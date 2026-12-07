@@ -129,7 +129,7 @@
 <div class="wrap">
 <div>
 <img alt="Glendora Pro Plumbing logo" class="foot-logo" height="56" src="/images/logo.png" width="160"/>
-<p>Licensed local plumbing for Glendora, CA and the east San Gabriel Valley. Call/text only, no forms, no waiting on a callback.</p>
+<p>Local plumbing for Glendora, CA and the east San Gabriel Valley. Call/text only, no forms, no waiting on a callback.</p>
 <p>1809 Park St, Suite 10, Glendora, CA 91740</p>
 <p><a href="tel:+16268986169">(626) 898-6169</a></p>
 <p><a href="mailto:contact@proplumbingglendora.com">contact@proplumbingglendora.com</a></p>
@@ -154,31 +154,31 @@
 </div>
 </div>
 <div class="wrap footer-legal">
-<p>Glendora Pro Plumbing is an independently owned and operated local plumbing service. Pricing mentioned on this site is general guidance, not a quote for your specific job. Call for an accurate, upfront estimate before any work begins.</p>
+<p>Glendora Pro Plumbing is an independently owned and operated local plumbing service. Pricing mentioned on this site is general guidance, not the quote for your specific job. Call for an accurate, upfront estimate before any work begins.</p>
 <p>© 2026 Glendora Pro Plumbing. Serving Glendora, CA and the surrounding area.</p>
 <p class="policy-disclosure" style="font-size:12px;opacity:.75;margin-top:14px;grid-column:1/-1">Disclosure: Emergency Plumber in Glendora, CA may receive compensation for calls and referrals connected through this website.</p></div>
 </footer>
 <script>
 (function(){
-  var btn = document.getElementById('hamburgerBtn');
-  var menu = document.getElementById('mobileMenu');
-  btn.addEventListener('click', function(){
-    var open = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    document.documentElement.style.overflow = open ? 'hidden' : '';
-  });
+ var btn = document.getElementById('hamburgerBtn');
+ var menu = document.getElementById('mobileMenu');
+ btn.addEventListener('click', function(){
+ var open = menu.classList.toggle('open');
+ btn.setAttribute('aria-expanded', open? 'true' : 'false');
+ document.documentElement.style.overflow = open? 'hidden' : '';
+ });
 })();
 (function(){
-  var fab = document.querySelector('.desktop-fab');
-  var foot = document.querySelector('footer');
-  if (!fab || !foot || !('IntersectionObserver' in window)) return;
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      fab.style.opacity = e.isIntersecting ? '0' : '1';
-      fab.style.pointerEvents = e.isIntersecting ? 'none' : 'auto';
-    });
-  }, {rootMargin: '0px 0px -10px 0px'});
-  io.observe(foot);
+ var fab = document.querySelector('.desktop-fab');
+ var foot = document.querySelector('footer');
+ if (!fab || !foot || !('IntersectionObserver' in window)) return;
+ var io = new IntersectionObserver(function(entries){
+ entries.forEach(function(e){
+ fab.style.opacity = e.isIntersecting? '0' : '1';
+ fab.style.pointerEvents = e.isIntersecting? 'none' : 'auto';
+ });
+ }, {rootMargin: '0px 0px -10px 0px'});
+ io.observe(foot);
 })();
 </script>
 </body>
