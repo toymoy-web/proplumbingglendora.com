@@ -45,6 +45,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .service-hero-early-call > a { max-inline-size: 100%; }
 .service-hero-early-call > .intake-call-default { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem 1rem; background: #203f50; color: white; border: 2px solid white; border-radius: .5rem; text-decoration: none; font: inherit; font-weight: 700; }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -103,15 +108,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="hero-photo-wrap"><img alt="Plumber using acoustic leak detection equipment against a wall" class="hero-photo" height="800" loading="lazy" src="/images/photos/leak-detection.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-l1" aria-labelledby="leadsmart-intake-l1-title">
 <h2 id="leadsmart-intake-l1-title">Hidden leaks, pipe joints and leaking shutoff valves</h2>
 <p>Call about leak detection in a kitchen or bathroom, a hidden line in a wall or ceiling, or a leak below ground. If it is a basement or outdoor pipe that needs repair, say where water appears. A high bill or meter movement with taps off can help locate a hidden leak. A leaking shutoff valve or pipe joint can also look like a larger line problem. Listening, electronic and thermal checks are possible methods, depending on the location.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need help finding a leak?</strong><p class="body-dispatch-text">Share where you first noticed water and whether it is still spreading.</p></div><a class="body-dispatch-call" href="tel:+16268986169">Call (626) 898-6169</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Overview</div><h2 class="h2-sm">Finding Leaks You Can't See</h2>
 <p class="prose">Most of the leak calls we get in Glendora don't start with a visible pipe break, they start with a water bill that jumped for no obvious reason, a water meter that's still spinning with every fixture in the house turned off, or a damp patch on a wall or floor with no clear source. That's exactly the situation electronic leak detection is built for: finding where water is escaping without cutting open walls or digging up the yard on a guess.</p><p class="prose">We use acoustic listening equipment and pressure testing to isolate a leak to a specific section of pipe before any repair work starts.</p><p class="prose">For a home on a slab foundation, that often means confirming whether the leak is actually under the slab or coming from somewhere more accessible, like a fitting behind a fixture or a supply line inside a wall. That's a distinction that changes both the repair method and the cost.</p>

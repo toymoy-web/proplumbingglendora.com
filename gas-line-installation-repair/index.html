@@ -45,6 +45,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .service-hero-early-call > a { max-inline-size: 100%; }
 .service-hero-early-call > .intake-call-default { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem 1rem; background: #203f50; color: white; border: 2px solid white; border-radius: .5rem; text-decoration: none; font: inherit; font-weight: 700; }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -103,15 +108,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="hero-photo-wrap"><img alt="Plumber working on a gas line fitting connection" class="hero-photo" height="800" loading="lazy" src="/images/photos/gas-line-installation-repair.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-a0" aria-labelledby="leadsmart-intake-a0-title">
 <h2 id="leadsmart-intake-a0-title">Gas line installation, repair and appliance connections</h2>
 <p>For planned gas plumbing, call about gas line installation, repair, replacement or professional leak detection. Say if the new connection is for a stove, dryer, outdoor grill, fireplace, pool heater or generator. If you smell gas or suspect an active leak, leave immediately and call your gas utility or emergency services from a safe location. Do not call to schedule plumbing work from inside.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Planning gas-line work?</strong><p class="body-dispatch-text">Tell us whether this is a new connection, relocation or other planned work.</p></div><a class="body-dispatch-call" href="tel:+16268986169">Call (626) 898-6169</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Overview</div><h2 class="h2-sm">Gas Line Work Done to Code, Every Time</h2>
 <p class="prose">Gas line work isn't a place to cut corners, and every job we do in Glendora, whether it's running a new line for an outdoor kitchen, connecting a tankless water heater, or repairing a leak, is pressure-tested and brought up to current code before we call it finished. If you smell gas, that's always treated as an emergency call, not a scheduled appointment.</p><p class="prose">Common jobs include extending a line for a new gas range, fireplace, or outdoor kitchen, upsizing an undersized line that's starving an appliance of proper pressure, and diagnosing and repairing leaks found either by smell, a failed pressure test, or a utility company notice.</p>
